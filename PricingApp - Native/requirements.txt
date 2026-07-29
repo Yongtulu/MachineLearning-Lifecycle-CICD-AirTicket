@@ -1,0 +1,20 @@
+# Web API backend
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Core ML / data stack
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==2.1.1
+joblib==1.4.2
+
+# Data validation / models
+pydantic==2.9.2
+
+# Frontend (Streamlit app)
+streamlit==1.38.0
+requests==2.32.3
+
+# Optional but useful with FastAPI (file upload etc.)
+python-multipart==0.0.9
+
